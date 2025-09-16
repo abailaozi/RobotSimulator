@@ -1,0 +1,14 @@
+C:\Users\BJI\Desktop\RobotSimulator\RobotSimulator.App\obj\Debug\net9.0\RobotSimulator.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BJI\Desktop\RobotSimulator\RobotSimulator.App\obj\Debug\net9.0\RobotSimulator.App.AssemblyInfoInputs.cache
+C:\Users\BJI\Desktop\RobotSimulator\RobotSimulator.App\obj\Debug\net9.0\RobotSimulator.App.AssemblyInfo.cs
+C:\Users\BJI\Desktop\RobotSimulator\RobotSimulator.App\obj\Debug\net9.0\RobotSimulator.App.csproj.CoreCompileInputs.cache
+C:\Users\BJI\Desktop\RobotSimulator\RobotSimulator.App\bin\Debug\net9.0\RobotSimulator.App.exe
+C:\Users\BJI\Desktop\RobotSimulator\RobotSimulator.App\bin\Debug\net9.0\RobotSimulator.App.deps.json
+C:\Users\BJI\Desktop\RobotSimulator\RobotSimulator.App\bin\Debug\net9.0\RobotSimulator.App.runtimeconfig.json
+C:\Users\BJI\Desktop\RobotSimulator\RobotSimulator.App\bin\Debug\net9.0\RobotSimulator.App.dll
+C:\Users\BJI\Desktop\RobotSimulator\RobotSimulator.App\bin\Debug\net9.0\RobotSimulator.App.pdb
+C:\Users\BJI\Desktop\RobotSimulator\RobotSimulator.App\obj\Debug\net9.0\RobotSimulator.App.dll
+C:\Users\BJI\Desktop\RobotSimulator\RobotSimulator.App\obj\Debug\net9.0\refint\RobotSimulator.App.dll
+C:\Users\BJI\Desktop\RobotSimulator\RobotSimulator.App\obj\Debug\net9.0\RobotSimulator.App.pdb
+C:\Users\BJI\Desktop\RobotSimulator\RobotSimulator.App\obj\Debug\net9.0\RobotSimulator.App.genruntimeconfig.cache
+C:\Users\BJI\Desktop\RobotSimulator\RobotSimulator.App\obj\Debug\net9.0\ref\RobotSimulator.App.dll
